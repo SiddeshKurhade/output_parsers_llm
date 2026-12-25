@@ -4,12 +4,12 @@ import os
 from langchain_core.prompts import PromptTemplate
 from langchain_classic.output_parsers import PydanticOutputParser
 from dotenv import load_dotenv
+from langchain_ollama import ChatOllama
 from pydantic import BaseModel, Field
 
 # Load environment variables
 load_dotenv()
 
-load_dotenv()
 
 
 model = ChatOllama(
